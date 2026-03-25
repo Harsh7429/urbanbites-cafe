@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Urban Bites Cafe - The best restaurant and cafe in Patna offering delicious food, fresh ingredients, and cozy ambience. Start your culinary journey with us today.">
+    <meta name="keywords" content="Restaurant in Patna, Cafe near me, Best food in Patna, Urban Bites Cafe, Coffee Patna, Dining in Patna">
+    <title>Urban Bites Cafe | Premium Cafe & Restaurant in Patna</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header id="header">
+        <div class="container nav-wrapper">
+            <a href="#" class="logo">
+                Urban<span>Bites</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#hero" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#features">Why Us</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#testimonials">Reviews</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="tel:+919876543210" class="btn btn-outline nav-btn"><i class="fas fa-phone"></i> Call Now</a>
+                <a href="#menu" class="btn btn-primary nav-btn">Order Now</a>
+                <button class="hamburger" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <!-- Using high-quality unsplash image for cafe/food background -->
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=2070&auto=format&fit=crop" alt="Delicious Food at Urban Bites Cafe">
+            <div class="overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <span class="badge fade-up">#1 Rated Cafe in Patna</span>
+            <h1 class="fade-up delay-1">Delicious Food,<br> <span>Delivered Fresh.</span></h1>
+            <p class="fade-up delay-2">Experience the finest culinary journey in Patna. From freshly brewed artisanal coffee to mouth-watering main courses, every bite is crafted to perfection with love and hygiene.</p>
+            <div class="hero-cta fade-up delay-3">
+                <a href="#menu" class="btn btn-primary btn-lg">View Menu</a>
+                <a href="#about" class="btn btn-outline btn-lg">Our Story</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container about-grid">
+            <div class="about-images slide-right">
+                <div class="img-wrapper main-img">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=2047&auto=format&fit=crop" alt="Cafe Interior">
+                </div>
+                <div class="img-wrapper sub-img">
+                    <img src="https://images.unsplash.com/photo-1498837167922-41c53bccc38f?q=80&w=2070&auto=format&fit=crop" alt="Chef preparing food">
+                </div>
+                <div class="experience-badge">
+                    <span class="number">10+</span>
+                    <span class="text">Years of<br>Excellence</span>
+                </div>
+            </div>
+            
+            <div class="about-text slide-left">
+                <span class="section-subtitle">Our Story</span>
+                <h2 class="section-title">A Taste of Passion Built in the Heart of <span>Patna</span></h2>
+                <p>Welcome to Urban Bites Cafe, where culinary passion meets exceptional ambience. We started our journey with a simple vision: to bring world-class dining experiences to Patna while staying rooted in warmth and hospitality.</p>
+                <p>Our expert chefs meticulously source the freshest local ingredients to curate a menu that tantalizes your taste buds. Whether you're here for a quick espresso, a family dinner, or celebrating a special moment, Urban Bites Cafe is the perfect destination.</p>
+                
+                <ul class="about-list">
+                    <li><i class="fas fa-check-circle"></i> Handcrafted premium beverages</li>
+                    <li><i class="fas fa-check-circle"></i> Authentic recipes with a modern twist</li>
+                    <li><i class="fas fa-check-circle"></i> Cozy, aesthetically pleasing ambience</li>
+                </ul>
+                
+                <a href="#contact" class="btn btn-primary mt-4">Visit Us Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section bg-darker">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <span class="section-subtitle">Discover Our Menu</span>
+                <h2 class="section-title">Curated For Maximum <span>Flavor</span></h2>
+            </div>
+            
+            <div class="menu-filters fade-up delay-1">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="starters">Starters</button>
+                <button class="filter-btn" data-filter="mains">Main Course</button>
+                <button class="filter-btn" data-filter="beverages">Beverages</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+            </div>
+            
+            <div class="menu-grid fade-up delay-2">
+                <!-- Starter 1 -->
+                <div class="menu-item starters" data-category="starters">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1541592106381-b31e967a5bfb?q=80&w=2070&auto=format&fit=crop" alt="Crispy Calamari">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-title-row">
+                            <h3>Crispy Spicy Wings</h3>
+                            <span class="price">₹299</span>
+                        </div>
+                        <p>Perfectly spiced, deep-fried chicken wings served with our signature dip.</p>
+                    </div>
+                </div>
+                <!-- Starter 2 -->
+                <div class="menu-item starters" data-category="starters">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?q=80&w=1780&auto=format&fit=crop" alt="Paneer Tikka">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-title-row">
+                            <h3>Paneer Tikka Skewers</h3>
+                            <span class="price">₹249</span>
+                        </div>
+                        <p>Char-grilled cottage cheese marinated in authentic Indian spices.</p>
+                    </div>
+                </div>
+                
+                <!-- Main 1 -->
+                <div class="menu-item mains" data-category="mains">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=1832&auto=format&fit=crop" alt="Pasta Arrabiata">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-title-row">
+                            <h3>Classic Pasta Arrabiata</h3>
+                            <span class="price">₹349</span>
+                        </div>
+                        <p>Al dente penne pasta tossed in a robust, spicy garlic tomato sauce.</p>
+                    </div>
+                </div>
+                <!-- Main 2 -->
+                <div class="menu-item mains" data-category="mains">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?q=80&w=1884&auto=format&fit=crop" alt="Butter Chicken">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-title-row">
+                            <h3>Urban Special Butter Chicken</h3>
+                            <span class="price">₹499</span>
+                        </div>
+                        <p>Rich, creamy and flavorful chicken curry served with garlic naan.</p>
+                    </div>
+                </div>
+                
+                <!-- Beverage 1 -->
+                <div class="menu-item beverages" data-category="beverages">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1887&auto=format&fit=crop" alt="Cappuccino">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-title-row">
+                            <h3>Artisanal Cappuccino</h3>
+                            <span class="price">₹199</span>
+                        </div>
+                        <p>Freshly brewed espresso with steamed milk foam and cocoa dusting.</p>
+                    </div>
+                </div>
+                <!-- Beverage 2 -->
+                <div class="menu-item beverages" data-category="beverages">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=80&w=1887&auto=format&fit=crop" alt="Mojito">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-title-row">
+                            <h3>Virgin Mint Mojito</h3>
+                            <span class="price">₹179</span>
+                        </div>
+                        <p>Refreshing blend of mint, lime, and sparkling water.</p>
+                    </div>
+                </div>
+                
+                <!-- Dessert 1 -->
+                <div class="menu-item desserts" data-category="desserts">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=1989&auto=format&fit=crop" alt="Chocolate Cake">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-title-row">
+                            <h3>Molten Lava Cake</h3>
+                            <span class="price">₹229</span>
+                        </div>
+                        <p>Warm chocolate cake with a gooey center, served with vanilla ice cream.</p>
+                    </div>
+                </div>
+                <!-- Dessert 2 -->
+                <div class="menu-item desserts" data-category="desserts">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?q=80&w=2070&auto=format&fit=crop" alt="Cheesecake">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-title-row">
+                            <h3>Classic New York Cheesecake</h3>
+                            <span class="price">₹259</span>
+                        </div>
+                        <p>Rich and creamy cheesecake with a buttery graham cracker crust.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5 fade-up delay-3">
+                <a href="https://wa.me/919876543210?text=Hi!%20I%20want%20to%20place%20an%20order%20from%20Urban%20Bites%20Cafe." target="_blank" class="btn btn-primary">Order via WhatsApp <i class="fab fa-whatsapp ms-2"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="features" class="features section">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <span class="section-subtitle">Excellence Guaranteed</span>
+                <h2 class="section-title">Why Choose <span>Urban Bites</span></h2>
+                <p class="section-description">We bring you the perfect combination of world-class recipes, premium quality ingredients, and unmatched hospitality.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card fade-up delay-1">
+                    <div class="icon-box">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>We source local, farm-fresh vegetables and premium meats every morning to guarantee exceptional taste and health.</p>
+                </div>
+                
+                <div class="feature-card fade-up delay-2">
+                    <div class="icon-box">
+                        <i class="fas fa-stopwatch"></i>
+                    </div>
+                    <h3>Fast Service</h3>
+                    <p>Enjoy your meals without the wait. Our highly-trained staff and efficient kitchen process ensures rapid table service and delivery.</p>
+                </div>
+                
+                <div class="feature-card fade-up delay-3">
+                    <div class="icon-box">
+                        <i class="fas fa-sparkles"></i>
+                    </div>
+                    <h3>Hygienic Kitchen</h3>
+                    <p>Your health is our priority. We maintain strict food safety standards and an ultra-hygienic environment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section bg-darker">
+        <div class="container-fluid p-0">
+            <div class="section-header text-center fade-up mb-4">
+                <span class="section-subtitle">Moments Captured</span>
+                <h2 class="section-title">A Glimpse of <span>Our Magic</span></h2>
+            </div>
+            
+            <div class="gallery-grid fade-up delay-1">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=1974&auto=format&fit=crop" alt="Cafe Ambience">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?q=80&w=2070&auto=format&fit=crop" alt="Beautiful Drinks">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=2070&auto=format&fit=crop" alt="Gourmet Dishes">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2?q=80&w=2070&auto=format&fit=crop" alt="Cafe Visitors">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1554679665-f5537f187268?q=80&w=1887&auto=format&fit=crop" alt="Best Food Patna">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <span class="section-subtitle">What They Say</span>
+                <h2 class="section-title">Loved by the People of <span>Patna</span></h2>
+            </div>
+            
+            <div class="testimonial-slider fade-up delay-1">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Absolutely the best cafe in Patna! The ambience is top-notch, and the Butter Chicken with Garlic Naan was out of this world. Highly recommend checking them out!"</p>
+                    <div class="reviewer">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=1470&auto=format&fit=crop" alt="Priya S.">
+                        <div class="reviewer-info">
+                            <h4>Priya Sharma</h4>
+                            <span>Local Guide</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="review-text">"Fast service and amazing quality. The artisanal coffee alone is worth a second visit. It's the perfect spot to hangout with friends in Patna."</p>
+                    <div class="reviewer">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1887&auto=format&fit=crop" alt="Rahul M.">
+                        <div class="reviewer-info">
+                            <h4>Rahul Mishra</h4>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Ordered takeout via WhatsApp. The food arrived piping hot, well-packaged, and incredibly fresh. Definitely my new go-to restaurant."</p>
+                    <div class="reviewer">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1887&auto=format&fit=crop" alt="Neha K.">
+                        <div class="reviewer-info">
+                            <h4>Neha Kumar</h4>
+                            <span>Food Blogger</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call To Action -->
+    <section class="cta section bg-accent text-center">
+        <div class="container fade-up">
+            <h2 class="cta-title">Hungry? Let's Fix That.</h2>
+            <p class="cta-subtitle">Craving something special? Reserve a table or order online now!</p>
+            <div class="cta-buttons">
+                <a href="#menu" class="btn btn-dark btn-lg">View Full Menu</a>
+                <a href="tel:+919876543210" class="btn btn-outline-dark btn-lg"><i class="fas fa-phone-alt ms-1"></i> +91 98765 43210</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#" class="logo">Urban<span>Bites</span></a>
+                    <p class="mt-3">The premier destination in Patna for exceptional coffee, mouth-watering gourmet dishes, and unforgettable dining experiences.</p>
+                    <div class="social-links mt-4">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Food Street, Near Boring Road, Patna, Bihar, 800001</li>
+                        <li><i class="fas fa-phone-alt"></i> <a href="tel:+919876543210">+91 98765 43210</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:hello@urbanbitescafe.com">hello@urbanbitescafe.com</a></li>
+                        <li><i class="fas fa-clock"></i> Mon - Sun: 11:00 AM - 11:00 PM</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-map">
+                    <h3>Find Us</h3>
+                    <div class="map-wrapper">
+                        <!-- Standard Google Maps IFRAME pointing to Patna, India -->
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115132.86107248889!2d85.05315891392656!3d25.608020755998188!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed5844f0bb6903%3A0x57ad330cb81d595c!2sPatna%2C%20Bihar!5e0!3m2!1sen!2sin!4v1700401825049!5m2!1sen!2sin" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Urban Bites Cafe. All Rights Reserved.</p>
+                <p class="developer">Website developed by Harsh</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919876543210?text=Hello%20Urban%20Bites%20Cafe!" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
